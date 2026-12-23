@@ -1,0 +1,7 @@
+[
+  {"transaction_id": "TXN-98765", "customer_id": "CUST-1024", "amount_inr": 45000, "merchant": "Metro Digital Services", "city": "Mumbai", "device_id": "DEV-UNKNOWN-77", "authentication_status": "unconfirmed"},
+  {"transaction_id": "TXN-98766", "customer_id": "CUST-1024", "amount_inr": 45000, "merchant": "Metro Digital Services", "city": "Mumbai", "device_id": "DEV-UNKNOWN-77", "authentication_status": "unconfirmed"},
+  {"transaction_id": "TXN-98767", "customer_id": "CUST-4-10", "amount_inr": 182000, "merchant": "Global Travel Exchange", "city": "Singapore", "device_id": "DEV-TRAVEL-12", "authentication_status": "confirmed"},
+  {"transaction_id": "TXN-98768", "customer_id": "CUST-7-02", "amount_inr": 9200, "merchant": "North Market", "city": "Delhi", "device_id": "DEV-KNOWN-51", "authentication_status": "confirmed"},
+  {"transaction_id": "TXN-98769", "customer_id": "CUST-8-19", "amount_inr": 12000, "merchant": "City Essentials", "city": "Hyderabad", "device_id": "DEV-UNKNOWN-89", "authentication_status": "unconfirmed"}
+]

@@ -1,0 +1,11 @@
+customer_id,name,account_age_days,risk_level,city,account_status
+CUST001,John Smith,1825,low,New York,active
+CUST002,Emma Johnson,730,low,Los Angeles,active
+CUST003,Michael Brown,365,medium,Chicago,active
+CUST004,Sarah Davis,180,high,Houston,flagged
+CUST005,Robert Wilson,2555,low,Phoenix,active
+CUST006,Lisa Anderson,90,high,Philadelphia,flagged
+CUST007,James Taylor,1095,low,San Antonio,active
+CUST008,Jennifer Martinez,450,medium,San Diego,active
+CUST009,William Garcia,30,very_high,Dallas,suspended
+CUST010,Mary Rodriguez,1460,low,San Jose,active

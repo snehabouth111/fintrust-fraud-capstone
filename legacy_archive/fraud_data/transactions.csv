@@ -1,0 +1,21 @@
+transaction_id,customer_id,amount,merchant,category,timestamp,status,country
+TXN001,CUST001,45.99,Amazon,Shopping,2024-01-15 10:30:00,completed,USA
+TXN002,CUST001,150.00,Starbucks,Dining,2024-01-15 12:00:00,completed,USA
+TXN003,CUST002,1200.00,Best Buy,Electronics,2024-01-16 14:22:00,completed,USA
+TXN004,CUST002,89.50,Target,Shopping,2024-01-16 15:45:00,completed,USA
+TXN005,CUST003,5000.00,Wire Transfer,Other,2024-01-17 09:15:00,flagged,USA
+TXN006,CUST003,250.00,Walmart,Shopping,2024-01-17 10:30:00,completed,USA
+TXN007,CUST004,10000.00,Crypto Exchange,Cryptocurrency,2024-01-18 08:00:00,blocked,Singapore
+TXN008,CUST004,500.00,Restaurant,Dining,2024-01-18 19:00:00,completed,USA
+TXN009,CUST004,2000.00,Wire Transfer,Other,2024-01-19 07:30:00,blocked,Hong Kong
+TXN010,CUST005,75.00,Gas Station,Transportation,2024-01-20 16:45:00,completed,USA
+TXN011,CUST006,3500.00,Jewelry Store,Shopping,2024-01-21 11:00:00,flagged,Russia
+TXN012,CUST006,50.00,Coffee Shop,Dining,2024-01-21 14:30:00,completed,USA
+TXN013,CUST007,200.00,Apple Store,Shopping,2024-01-22 13:20:00,completed,USA
+TXN014,CUST008,125.00,Grocery,Shopping,2024-01-22 17:00:00,completed,USA
+TXN015,CUST009,15000.00,Bitcoin Exchange,Cryptocurrency,2024-01-23 03:00:00,blocked,Unknown
+TXN016,CUST009,8000.00,Money Mart,Other,2024-01-23 05:15:00,blocked,Mexico
+TXN017,CUST010,300.00,Restaurant,Dining,2024-01-23 20:00:00,completed,USA
+TXN018,CUST001,2500.00,Unknown Merchant,Other,2024-01-24 02:30:00,blocked,Nigeria
+TXN019,CUST003,950.00,Gaming Platform,Entertainment,2024-01-24 22:45:00,flagged,USA
+TXN020,CUST005,65.50,Pharmacy,Healthcare,2024-01-25 10:15:00,completed,USA

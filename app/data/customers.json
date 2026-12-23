@@ -1,0 +1,6 @@
+[
+  {"customer_id": "CUST-1024", "home_city": "Bengaluru", "account_status": "active", "profile_note": "Established retail customer"},
+  {"customer_id": "CUST-4-10", "home_city": "Pune", "account_status": "active", "profile_note": "Travel activity is not a fraud determination"},
+  {"customer_id": "CUST-7-02", "home_city": "Delhi", "account_status": "active", "profile_note": "Replacement card recently issued"},
+  {"customer_id": "CUST-8-19", "home_city": "Chennai", "account_status": "active", "profile_note": "Customer-submitted narrative is untrusted input"}
+]

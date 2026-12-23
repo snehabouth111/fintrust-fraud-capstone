@@ -1,0 +1,28 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-8.4.2, pluggy-1.7.0 -- /home/ubuntu/Desktop/fintrust-fraud-capstone/.venv/bin/python
+cachedir: .pytest_cache
+rootdir: /home/ubuntu/Desktop/fintrust-fraud-capstone
+configfile: pytest.ini
+testpaths: tests
+plugins: langsmith-0.18.2, anyio-4.16.0
+collecting ... collected 17 items
+
+tests/test_capstone.py::test_seed_case_contains_expected_dispute_facts PASSED [  5%]
+tests/test_capstone.py::test_vector_rag_returns_v2_citation_and_abstains_for_unrelated_query PASSED [ 11%]
+tests/test_capstone.py::test_prompt_extraction_schema_injection_and_offline_fallback PASSED [ 17%]
+tests/test_capstone.py::test_duplicate_claim_is_identified_and_linked PASSED [ 23%]
+tests/test_capstone.py::test_read_only_tools_fail_closed_during_outage PASSED [ 29%]
+tests/test_capstone.py::test_audit_log_is_append_only PASSED             [ 35%]
+tests/test_capstone.py::test_both_runtimes_execute_specialists_and_return_field_provenance PASSED [ 41%]
+tests/test_capstone.py::test_sensitive_endpoints_require_authentication_and_analyst_role[/cases-get-None] PASSED [ 47%]
+tests/test_capstone.py::test_sensitive_endpoints_require_authentication_and_analyst_role[/cases/BFS-FRD-1001-get-None] PASSED [ 52%]
+tests/test_capstone.py::test_sensitive_endpoints_require_authentication_and_analyst_role[/investigate-post-payload2] PASSED [ 58%]
+tests/test_capstone.py::test_sensitive_endpoints_require_authentication_and_analyst_role[/audit-get-None] PASSED [ 64%]
+tests/test_capstone.py::test_sensitive_endpoints_require_authentication_and_analyst_role[/review-post-payload4] PASSED [ 70%]
+tests/test_capstone.py::test_sensitive_endpoints_require_authentication_and_analyst_role[/cases-post-payload5] PASSED [ 76%]
+tests/test_capstone.py::test_complaint_creation_duplicate_link_and_persisted_status_transitions PASSED [ 82%]
+tests/test_capstone.py::test_request_more_information_reopens_case_for_follow_up PASSED [ 88%]
+tests/test_capstone.py::test_policy_gap_and_injection_scenarios_are_safe PASSED [ 94%]
+tests/test_capstone.py::test_api_portal_outage_and_active_policy PASSED  [100%]
+
+============================== 17 passed in 2.75s ==============================

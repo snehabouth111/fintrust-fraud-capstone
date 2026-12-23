@@ -1,0 +1,6 @@
+case_id,customer_id,description,status,created_date,assigned_to
+CASE001,CUST004,Suspicious international transactions,open,2024-01-18,Investigator_A
+CASE002,CUST006,High-value jewelry purchase followed by account activity,open,2024-01-21,Investigator_B
+CASE003,CUST009,Multiple large cryptocurrency transactions from new account,closed,2024-01-23,Investigator_A
+CASE004,CUST001,Unrecognized transaction from Nigeria,open,2024-01-24,Investigator_C
+CASE005,CUST003,Large wire transfer with gaming activity,open,2024-01-24,Investigator_B

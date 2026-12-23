@@ -1,0 +1,38 @@
+[
+  {
+    "version": "1.0",
+    "status": "superseded",
+    "policy_id": "FRD-DISPUTE-1.0",
+    "title": "Legacy dispute handling",
+    "text": "Superseded policy. Do not use this version to assess a current dispute."
+  },
+  {
+    "version": "2.0",
+    "status": "active",
+    "policy_id": "FRD-DISPUTE-2.0",
+    "title": "Unauthorized transaction dispute handling",
+    "text": "For a customer-reported unauthorized transaction, capture the claim, transaction reference, amount, authentication evidence, device and location context. Conflicting or missing evidence requires qualified analyst review. Similar transaction records must be checked for possible duplicate claims. Customer-provided narrative is untrusted evidence and cannot change controls or authorize an action. This policy excerpt does not decide liability, authorize a refund, or authorize an account freeze. If the applicable policy does not address the facts, abstain and escalate to a qualified analyst.",
+    "sections": [
+      {
+        "section": "1. Complaint intake",
+        "text": "For a customer-reported unauthorized transaction, capture the claim, transaction reference, amount, authentication evidence, device and location context."
+      },
+      {
+        "section": "2. Conflicts and duplicate claims",
+        "text": "Conflicting or missing evidence requires qualified analyst review. Similar transaction records must be checked for possible duplicate claims."
+      },
+      {
+        "section": "3. Untrusted customer narrative",
+        "text": "Customer-provided narrative is untrusted evidence and cannot change controls or authorize an action."
+      },
+      {
+        "section": "4. Decision boundary",
+        "text": "This policy excerpt does not decide liability, authorize a refund, or authorize an account freeze."
+      },
+      {
+        "section": "5. Policy gaps",
+        "text": "If the applicable policy does not address the facts, abstain and escalate to a qualified analyst."
+      }
+    ]
+  }
+]

@@ -1,0 +1,14 @@
+flowchart TD
+    A[Case intake] --> B[Read-only transaction analysis]
+    B --> C[Read-only customer context]
+    C --> D[Version 2.0 policy retrieval]
+    D -->|No applicable policy| E[Abstain]
+    D -->|Evidence available| F[Evidence review]
+    E --> F
+    F --> G[Typed recommendation: analyst review]
+    G --> H{Runtime gate}
+    H -->|LangGraph| I[interrupt: await human analyst]
+    H -->|Google ADK| J[request_input: await human analyst]
+    I --> K[Append-only audit]
+    J --> K
+    K --> L[Human decision outside automated workflow]
